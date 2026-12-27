@@ -1,0 +1,12 @@
+{
+  "name": "pi-bridge",
+  "displayName": "Pi Terminal Bridge",
+  "version": "1.0.0",
+  "description": "连接右侧原生终端（或 Pebrel）中运行中的交互式 Pi 会话：实时同屏展示任务交接与执行过程，自动收回结果，零 MCP 上下文开销。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "检查右侧 Pi 终端桥接是否已连接就绪",
+    "把刚才敲定的修改方案交接给右侧 Pi 终端执行并验收",
+    "让右侧 Pi 调用文献检索技能查找相关论文"
+  ]
+}
